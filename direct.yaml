@@ -1,0 +1,12 @@
+# 个人补充直连规则集（走本地宽带，不消耗代理流量）
+payload:
+  # === Tailscale & 私有内网 ===
+  - DOMAIN-SUFFIX,ts.net
+  - IP-CIDR,100.64.0.0/10,no-resolve
+
+  # === 国内大模型直连 ===
+  - DOMAIN-SUFFIX,deepseek.com
+
+  # === NVIDIA 显卡驱动下载直连 ===
+  - DOMAIN-SUFFIX,ota-downloads.nvidia.com
+  - DOMAIN-SUFFIX,download.nvidia.com
